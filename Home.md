@@ -1,1 +1,5 @@
-Welcome to the config wiki!
+Configuration is a critical part of any software library, and over time, can grow unwieldy if not managed well. Developers often add new options, seldom remove existing options, and sometimes need to change defaults, which is a maintanence issue for users of the product. Typically, different code handles validation of the schema, validation of the applicability of the options to the current platform, validation of the viability of a particular set of configuration options, and validation of the instantiation of objects that rely on this configuration. Sometimes, these steps are skipped entirely, and error detection occurs when an object cannot be created or an exception is thrown. 
+
+This project aims to provide a declarative way of using configuration that can address all of these validation steps, as well as generate configuration documentation.
+
+Here's an outline of what we still need to accomplish: [Plans]
