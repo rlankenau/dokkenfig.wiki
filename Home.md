@@ -2,4 +2,4 @@ Configuration is a critical part of any software library, and over time, can gro
 
 This project aims to provide a declarative way of using configuration that can address all of these validation steps, as well as generate configuration documentation.
 
-Here's an outline of what we still need to accomplish: [Plans]
+Here's an outline of what we still need to accomplish: [[Plans]]
