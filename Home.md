@@ -5,3 +5,5 @@ This project aims to provide a declarative way of using configuration that can a
 Our approach to configuration is event-driven.  Rather than viewing a configuration as a database of values that can be accessed as necessary, developers link objects to the configuration options they expect, and the objects are notified when there is a change.  This allows for validation of options which interact with each other, which can be difficult to handle otherwise.
 
 Here's an outline of what we still need to accomplish: [[Plans]]
+
+[[Validation]] is the most critical part of the project at this point.  The wiki page documents how different parts of the config are validated.
