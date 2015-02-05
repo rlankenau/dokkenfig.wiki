@@ -27,7 +27,7 @@ In this example, there is one valid range, between 1024 and 4096.  The SchemaVal
 These validators can be composed, and the resulting conditions will be checked any time an option is set.  Documentation reflecting the limitations will also be generated.
 
 Here's an example of a more complex validator:
-    AnyOf(ValidRange(1024,2048), ValidDiscrete(8192), ValidDiscrete(65536))
+    AnyOf(ValidRange(1024,2048), ValidDiscreteNumeric(8192), ValidDiscreteNumeric(65536))
 
 # Platform Validation
 
